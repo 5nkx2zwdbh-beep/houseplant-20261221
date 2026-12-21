@@ -10,6 +10,7 @@ import os
 from pathlib import Path
 
 # Soda first, exile second, resignation last.
+# Revised once by hand: 'exiled to the hallway' over 'moved'.
 LINE = ("You watered me with flat soda in October and exiled me "
         "to the hallway; I'm not dying, I'm resigning.")
 
